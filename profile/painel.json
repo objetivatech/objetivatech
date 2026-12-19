@@ -21,7 +21,7 @@
       "data": "11/12/2026"
     }
   ],
-  "atualizado": "18/12/2026",
+  "atualizado": "19/12/2026",
   "github": {
     "repos": 30,
     "seguidores": 0,
@@ -30,15 +30,15 @@
     "linguagens": [
       [
         "CSS",
-        68
+        63
       ],
       [
         "TypeScript",
-        32
+        30
       ],
       [
         "Python",
-        0
+        8
       ]
     ]
   }
