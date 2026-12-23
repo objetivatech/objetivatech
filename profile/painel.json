@@ -1,6 +1,16 @@
 {
   "posts": [
     {
+      "titulo": "ROI de SEO: como calcular o retorno do investimento orgânico",
+      "link": "https://ranktop.com.br/blog/roi-de-seo-como-calcular-o-retorno-do-investimento-organico",
+      "data": "23/12/2026"
+    },
+    {
+      "titulo": "Relatório de SEO mensal: modelo com os KPIs que importam",
+      "link": "https://ranktop.com.br/blog/relatorio-de-seo-mensal-modelo-com-os-kpis-que-importam",
+      "data": "22/12/2026"
+    },
+    {
       "titulo": "Agência de SEO ou consultor especializado: qual atende melhor a equipe interna",
       "link": "https://ranktop.com.br/blog/agencia-de-seo-ou-consultor-especializado-qual-atende-melhor-a-equipe-interna",
       "data": "18/12/2026"
@@ -9,19 +19,9 @@
       "titulo": "Como avaliar cases de SEO de uma agência antes de contratar",
       "link": "https://ranktop.com.br/blog/como-avaliar-cases-de-seo-de-uma-agencia-antes-de-contratar",
       "data": "16/12/2026"
-    },
-    {
-      "titulo": "Garantia de primeiro lugar no Google: por que nenhuma agência pode prometer",
-      "link": "https://ranktop.com.br/blog/garantia-de-primeiro-lugar-no-google-por-que-nenhuma-agencia-pode-prometer",
-      "data": "13/12/2026"
-    },
-    {
-      "titulo": "SEO de conteúdo B2B: como transformar artigos em leads qualificados",
-      "link": "https://ranktop.com.br/blog/seo-de-conteudo-b2b-como-transformar-artigos-em-leads-qualificados",
-      "data": "11/12/2026"
     }
   ],
-  "atualizado": "22/12/2026",
+  "atualizado": "23/12/2026",
   "github": {
     "repos": 30,
     "seguidores": 0,
