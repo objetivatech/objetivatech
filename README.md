@@ -56,10 +56,10 @@
 **Escrevendo no blog da RankTop**
 
 <!-- BLOG:INICIO -->
+- [Checklist do Perfil da Empresa no Google para negócios regionais](https://ranktop.com.br/blog/checklist-do-perfil-da-empresa-no-google-para-negocios-regionais?utm_source=github&utm_medium=perfil&utm_campaign=perfil-diogo)
 - [ROI de SEO: como calcular o retorno do investimento orgânico](https://ranktop.com.br/blog/roi-de-seo-como-calcular-o-retorno-do-investimento-organico?utm_source=github&utm_medium=perfil&utm_campaign=perfil-diogo)
 - [Relatório de SEO mensal: modelo com os KPIs que importam](https://ranktop.com.br/blog/relatorio-de-seo-mensal-modelo-com-os-kpis-que-importam?utm_source=github&utm_medium=perfil&utm_campaign=perfil-diogo)
 - [Agência de SEO ou consultor especializado: qual atende melhor a equipe interna](https://ranktop.com.br/blog/agencia-de-seo-ou-consultor-especializado-qual-atende-melhor-a-equipe-interna?utm_source=github&utm_medium=perfil&utm_campaign=perfil-diogo)
-- [Como avaliar cases de SEO de uma agência antes de contratar](https://ranktop.com.br/blog/como-avaliar-cases-de-seo-de-uma-agencia-antes-de-contratar?utm_source=github&utm_medium=perfil&utm_campaign=perfil-diogo)
 <!-- BLOG:FIM -->
 
 ## <img src="profile/titulo-contato.svg" width="880" alt="06 / Contato" />

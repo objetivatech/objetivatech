@@ -1,6 +1,11 @@
 {
   "posts": [
     {
+      "titulo": "Checklist do Perfil da Empresa no Google para negócios regionais",
+      "link": "https://ranktop.com.br/blog/checklist-do-perfil-da-empresa-no-google-para-negocios-regionais",
+      "data": "25/12/2026"
+    },
+    {
       "titulo": "ROI de SEO: como calcular o retorno do investimento orgânico",
       "link": "https://ranktop.com.br/blog/roi-de-seo-como-calcular-o-retorno-do-investimento-organico",
       "data": "23/12/2026"
@@ -14,14 +19,9 @@
       "titulo": "Agência de SEO ou consultor especializado: qual atende melhor a equipe interna",
       "link": "https://ranktop.com.br/blog/agencia-de-seo-ou-consultor-especializado-qual-atende-melhor-a-equipe-interna",
       "data": "18/12/2026"
-    },
-    {
-      "titulo": "Como avaliar cases de SEO de uma agência antes de contratar",
-      "link": "https://ranktop.com.br/blog/como-avaliar-cases-de-seo-de-uma-agencia-antes-de-contratar",
-      "data": "16/12/2026"
     }
   ],
-  "atualizado": "24/12/2026",
+  "atualizado": "25/12/2026",
   "github": {
     "repos": 30,
     "seguidores": 0,
@@ -34,7 +34,7 @@
       ],
       [
         "TypeScript",
-        30
+        29
       ],
       [
         "Python",
