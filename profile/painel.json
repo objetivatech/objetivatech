@@ -1,6 +1,11 @@
 {
   "posts": [
     {
+      "titulo": "Como conseguir mais avaliações no Google para seu negócio local",
+      "link": "https://ranktop.com.br/blog/como-conseguir-mais-avaliacoes-no-google-para-seu-negocio-local",
+      "data": "28/12/2026"
+    },
+    {
       "titulo": "Checklist do Perfil da Empresa no Google para negócios regionais",
       "link": "https://ranktop.com.br/blog/checklist-do-perfil-da-empresa-no-google-para-negocios-regionais",
       "data": "25/12/2026"
@@ -14,14 +19,9 @@
       "titulo": "Relatório de SEO mensal: modelo com os KPIs que importam",
       "link": "https://ranktop.com.br/blog/relatorio-de-seo-mensal-modelo-com-os-kpis-que-importam",
       "data": "22/12/2026"
-    },
-    {
-      "titulo": "Agência de SEO ou consultor especializado: qual atende melhor a equipe interna",
-      "link": "https://ranktop.com.br/blog/agencia-de-seo-ou-consultor-especializado-qual-atende-melhor-a-equipe-interna",
-      "data": "18/12/2026"
     }
   ],
-  "atualizado": "27/12/2026",
+  "atualizado": "28/12/2026",
   "github": {
     "repos": 30,
     "seguidores": 0,
